@@ -41,7 +41,15 @@
           "title": "Making health information accessible",
           "description": "Revised lesson plan · Canva, plain language, and audience-centered infographics · November 2025",
           "lesson": true,
-          "reflection": "My peers were definitely right that the original version needed more time. I had planned a demonstration, a plain-language lesson, group work, presentations, and an exit ticket in 45 minutes, which was probably a bit ambitious! Expanding it to 60 minutes gave the group activity and presentations more room. The feedback also helped me clarify how students would receive comments on their work. I chose this lesson because it connects directly to why I enjoy Writing for the Health Professions: knowing the science is important, but being able to explain it to someone else matters too. I like that students would actually make something instead of just hearing about good design. At the time I wrote the revision, I had not taught the lesson yet, so my reflection here is on the planning and peer feedback."
+          "reflection": "My peers were definitely right that the original version needed more time. I had planned a demonstration, a plain-language lesson, group work, presentations, and an exit ticket in 45 minutes, which was probably a bit ambitious! Expanding it to 60 minutes gave the group activity and presentations more room. The feedback also helped me clarify how students would receive comments on their work. I chose this lesson because it connects directly to why I enjoy Writing for the Health Professions: knowing the science is important, but being able to explain it to someone else matters too. I like that students would actually make something instead of just hearing about good design. At the time I wrote the revision, I had not taught the lesson yet, so my reflection here is on the planning and peer feedback.",
+          "sources": "My revised plan draws on AERO’s “How Students Learn Best” for scaffolding and active engagement, Wiggins’ emphasis on transfer for the practical design task, and Hedengren’s approach to feedback as discovery for questions about audience and clarity. The NIH Plain Language Checklist supports the language revision activity. These are the sources identified in my first-semester revision."
+        },
+        {
+          "id": "class-observation-2025",
+          "title": "Watching a citation mini-lesson",
+          "description": "Class observation reflection · Fall 2025 · Instructor and UTA names are pseudonyms",
+          "body": "Watching this class reminded me a lot of my own ENGL395 section. Even though my class is focused on professional writing, a lot of the same challenges are there, especially with keeping students engaged. I also do mini-lessons like Avery, and it was cool to see how she handled hers. She came across confident and casual, and I liked how she broke down something technical in a way that didn’t feel intimidating.\n\nI could definitely relate to Professor Rowan trying to balance structure with energy. Sometimes being direct is the only way to keep everyone on track, especially when people are zoning out. I liked that he didn’t overcomplicate anything; he kept it moving, joked with the class, and still got the main points across.\n\nIt made me think more about my own pacing and how I manage engagement on slower days. It was nice to see that even experienced instructors and other UTAs deal with the same stuff: it’s just part of the job. Overall, it was a chill and helpful observation. And yes, I’m writing this probably very late in comparison to my peers–I fear I have been rather busy these past couple of weeks.",
+          "artifactLabel": "Observation reflection"
         },
         {
           "id": "final-essay",
@@ -54,19 +62,35 @@
     },
     "fall-2026": {
       "title": "Fall 2026",
-      "intro": "Teaching insights and classroom practice from my second semester, with a focus on helping students communicate health campaigns to broader audiences.",
+      "intro": "I returned to Writing for the Health Professions in Fall 2026. These examples show how I approached feedback, paid attention to participation, and planned a guest lesson around questions students could discuss.",
       "entries": [
         {
-          "title": "Teaching and learning logs",
-          "description": "Selected classroom moments with commentary on what I learned and how my practice has changed."
+          "id": "fall-2026-teaching-log",
+          "title": "Giving students a place to start",
+          "description": "Teaching log · November 2026 · Adapted from my reference-review notes",
+          "artifactLabel": "Teaching log",
+          "body": "While looking over references for ENGL395, I noticed that some of the same issues came up across drafts. In my notes I wrote, “Check organizational authors for the web sources.” I also made a point of marking the places where I needed to open a source before telling a student to change a citation. One of my notes says, “Only part of the References page available, so full list and alphabetical order not checked.”\n\nThis was the sort of review where it helped to think about which things I could explain to the class together. For a web citation, I could ask students to take a source they had already used, open it again, and check who was responsible for the information. That gives them a way to check the other references on their own.",
+          "reflection": "At the time, I was looking closely at individual entries. Reading the notes now, I can see how much of the work was deciding what I could tell from the page in front of me. I used to want my comments to cover everything. I would now start with one pattern and a question the student can use on the next entry. I have gotten better at being specific and supportive without giving them the answer outright which I honestly think does more harm than good."
         },
         {
-          "title": "Class observations",
-          "description": "Reflections on observed teaching practices. Names will be changed before publication."
+          "id": "class-observation-2026",
+          "title": "What I could see from my seat",
+          "description": "Class observation reflection · Fall 2026 · Instructor and UTA names are pseudonyms",
+          "artifactLabel": "Observation reflection",
+          "body": "Observing Morgan’s class made me think about how different the UTA role can look depending on the class. Professor Ellis led most of the discussion, so I was not always sure how Morgan was involved. Her follow-up message gave me more context, especially when she explained that students met with her and Professor Ellis about individual concerns after class. That helped me recognize that some of a UTA’s work may be less visible during the main lesson.\n\nHonestly, I had trouble staying engaged at certain points. I did not have the same context for the cases and assignments as the students, which made parts of the discussion difficult to follow. My seat also made it harder to see everyone. Looking back at my notes, I realized that my own confusion influenced how I interpreted the class. This reminded me to separate what I actually observed from my personal reactions.\n\nThe experience also made me think about participation in my own classroom. A few students contributed frequently, while others were quieter. As a UTA, I want to pay closer attention to those patterns that I too often observe and help create opportunities for more students to contribute in what they feel is a safe place. I also want to make sure students understand how a discussion connects to their assignments, since that connection can make it easier to stay involved. I think often times discussions are seemed as “fillers.” Truth be told, if I felt that way, I also would feel less focused. I think it truly does depend on perspective."
         },
         {
-          "title": "Semester reflection",
-          "description": "A reflection on this semester’s experiences and my development as a teaching assistant."
+          "id": "guest-lesson-2026",
+          "title": "Teaching a lesson on AI and writing",
+          "description": "Guest lesson · December 2026",
+          "artifactLabel": "Lesson overview",
+          "body": "I brought together medical education, journal publishing, and admissions to give students several situations where the same tool might raise different questions. The lesson includes two free-response prompts and an anonymous survey from our class.",
+          "citations": [
+            {
+              "label": "Read the lesson plan, slides, and teaching reflection",
+              "url": "lesson-plans.html#ai-research-and-admissions"
+            }
+          ]
         }
       ]
     },
@@ -79,21 +103,138 @@
           "title": "Plain language and health infographics",
           "description": "Fall 2025 · A 60-minute lesson for Writing for the Health Professions.",
           "lesson": true,
-          "reflection": "My peers were definitely right that the original version needed more time. I had planned a demonstration, a plain-language lesson, group work, presentations, and an exit ticket in 45 minutes, which was probably a bit ambitious! Expanding it to 60 minutes gave the group activity and presentations more room. The feedback also helped me clarify how students would receive comments on their work. I chose this lesson because it connects directly to why I enjoy Writing for the Health Professions: knowing the science is important, but being able to explain it to someone else matters too. I like that students would actually make something instead of just hearing about good design. At the time I wrote the revision, I had not taught the lesson yet, so my reflection here is on the planning and peer feedback."
+          "reflection": "My peers were definitely right that the original version needed more time. I had planned a demonstration, a plain-language lesson, group work, presentations, and an exit ticket in 45 minutes, which was probably a bit ambitious! Expanding it to 60 minutes gave the group activity and presentations more room. The feedback also helped me clarify how students would receive comments on their work. I chose this lesson because it connects directly to why I enjoy Writing for the Health Professions: knowing the science is important, but being able to explain it to someone else matters too. I like that students would actually make something instead of just hearing about good design. At the time I wrote the revision, I had not taught the lesson yet, so my reflection here is on the planning and peer feedback.",
+          "sources": "My revised plan draws on AERO’s “How Students Learn Best” for scaffolding and active engagement, Wiggins’ emphasis on transfer for the practical design task, and Hedengren’s approach to feedback as discovery for questions about audience and clarity. The NIH Plain Language Checklist supports the language revision activity. These are the sources identified in my first-semester revision."
         },
         {
-          "title": "Lesson plan 02",
-          "description": "A second polished lesson plan, followed by its sources and a reflection on delivery or feedback."
+          "id": "ai-research-and-admissions",
+          "title": "AI in health research and medical school admissions",
+          "description": "Fall 2026 · ENGL 395 guest lesson · Taught in class · 25-minute core plan",
+          "lessonSections": [
+            {
+              "heading": "Purpose",
+              "text": "Students compare decisions about AI use in research writing and medical school admissions. They explain who is responsible for a piece of writing and what a person should check when AI is involved."
+            },
+            {
+              "heading": "Learning objectives",
+              "items": [
+                "Explain how a prompt can change the formality of a sentence while keeping its meaning.",
+                "Compare what writers may be expected to do themselves in a journal article and a medical school application.",
+                "Identify a specific check to make before citing an AI summary or relying on an AI screening decision."
+              ]
+            },
+            {
+              "heading": "Materials",
+              "items": [
+                "Presentation, projector, and two short-response prompts. Use an anonymous polling tool, written responses, or a brief partner discussion.",
+                "The anonymous class survey scenarios and summary of 16 responses.",
+                "Short publisher and admissions policy excerpts, linked below."
+              ]
+            },
+            {
+              "heading": "25-minute sequence",
+              "table": [
+                [
+                  "0–2 min",
+                  "Opening response",
+                  "Ask what possibility or concern comes to mind when students hear “AI in research.” Read a few answers aloud."
+                ],
+                [
+                  "2–6 min",
+                  "Changing the tone",
+                  "Briefly introduce how models train and how prompts guide responses. Read the casual and more formal red examples and ask which words shifted the tone."
+                ],
+                [
+                  "6–9 min",
+                  "Medical education",
+                  "Use the PCOM announcement to ask which skills medical students should be able to practice independently."
+                ],
+                [
+                  "9–16 min",
+                  "Research writing",
+                  "Compare grammar checking with outlining or rewriting an argument. Discuss the class survey, then ask what students would check before citing an AI article summary."
+                ],
+                [
+                  "16–23 min",
+                  "Admissions",
+                  "Compare Stanford’s applicant guidance with AAMC’s account of Hofstra’s screening process. Ask how it would feel if AI screened an essay before a person read it."
+                ],
+                [
+                  "23–25 min",
+                  "Closing discussion",
+                  "Ask each student to name one task they would trust AI to help with and one check they would make themselves."
+                ]
+              ]
+            },
+            {
+              "heading": "Evidence of learning",
+              "text": "In the anonymous class survey, eight of 16 respondents chose no AI for a journal article, four chose brainstorming, and four chose help with an outline or first draft. Ask students to explain a difference between two of those choices. Listen for a specific reason tied to who is responsible for the work. If time allows, extend the discussion to which parts of a systematic review a screening tool might support and what the authors must check."
+            }
+          ],
+          "file": "materials/ai-in-medicine-guest-lesson.pdf",
+          "fileTitle": "Guest lesson slides",
+          "slideTranscript": "1. OPENING FREE RESPONSE\nWhen you hear “AI in research,”\nwhat’s one possibility or concern\nthat comes to mind?\nWrite a short response\n\n2. WRITING FOR HEALTH PROFESSIONS\nWho’s using AI in medicine/research?\nNate Monteparte   /   ENGL395\nPhoto · National Cancer Institute\n\n3. A SHORT HISTORY OF AI WRITING\nHow AI got better at writing\n1986\nBackpropagation\nA practical way to train neural networks with multiple layers.\nRumelhart et al., 1986\n2017\nTransformers\nAttention lets the model weigh which parts of the context matter.\nVaswani et al., 2017\n2020\nExamples in\nthe prompt\nGPT-3 followed examples in a prompt with its weights held fixed.\nBrown et al., 2020\nToday\nPersonal writing style\nGrammarly can build a voice profile from your writing and apply it to new text.\nGrammarly voice profiles\nWhat happens during training?\nThe model predicts the next token (a piece of text). Backpropagation computes gradients from the prediction error. An optimizer uses them to update the weights.\n\n4. CONTEXT  /  WRITING STYLE\nSame idea, different tone\nA prompt can ask for a more formal tone while keeping the same meaning.\nCASUAL ORIGINAL\n“I love the color red. It is amazing. It is the best thing ever.”\nTONE INSTRUCTION\n“Rewrite this in a more sophisticated tone. Keep the meaning the same.”\nSOPHISTICATED REWRITE\n“I have a deep appreciation for the color red. In my view, its appeal is unparalleled.”\n*High level prompt engineering can grant immense flexibility and render AI usage undetectable*\nBrown et al., 2020 · Prompt context\n\n5. MEDICAL SCHOOL  /  PHILADELPHIA COLLEGE OF OSTEOPATHIC MEDICINE\nAI support in medical learning?\n“We want students to use AI to enhance their understanding while preserving the core diagnostic reasoning and problem-solving skills essential to medical practice.”\nJason Kaplan, DO, PCOM’s coordinator for AI strategy\nPCOM announcement · October 20, 2026\n\n6. RESEARCH WRITING  /  UMD LIBRARIES\nOpen UMD’s publisher policy guide\n\n7. ZOOM IN  /  CAMBRIDGE UNIVERSITY PRESS\nWhat counts as help?\nAI fixes your grammar. Then it rewrites your argument.\nAt what point would you disclose it?\nPolicy excerpt pictured in the UMD Libraries guide\n\n8. ENGL 395 CLASS SURVEY  /  16 ANONYMOUS RESPONSES\nWhere did we draw the line?\nWhat level of AI would you allow for each writing task?\nIs AI acceptable for naming a health campaign?\n11 It depends     ·     4 Yes     ·     1 No\nOf 16 journal-paper responses, eight chose no AI, four chose brainstorming, and four chose outline or first draft.\n\n9. ENGL 395 CLASS SURVEY  /  MEDICAL JOURNAL ARTICLE\nWhat counted as help?\nWHY SAY NO TO AI?\n“too important”\nHOW WOULD YOU USE IT?\n“using ai to check already made outline”\nWHO SHOULD DECIDE?\n“should be agreed upon with team”\n\n10. READING A PAPER  /  SCIENCEDIRECT\nWould you click “Summarize this article”?\nArticle screenshot · Temple University Libraries\n\n11. APPLYING TO MED SCHOOL  /  STANFORD\n“Your application should reflect your own thinking, judgment, and expression.”\nBrainstorming? Yes.\nAI drafts the essay? No.\nStanford Medicine · Policy on AI Use\n\n12. NOW LOOK AT THE ADMISSIONS OFFICE\nWho gets to use an AI voice?\nStanford wants to hear your own voice.\nShould an admissions office use its own, too?\nUniversity of Cincinnati College of Medicine · Admissions\n\n13. APPLYING TO MED SCHOOL  /  THE ROLLING TIMELINE\nDoes applying earlier help?\n+27%\nmore completed Texas health professions applications by May 28, 2026, vs. a year earlier\nWhy timing matters\nMany schools consider complete files for interview slots on a rolling basis and urges applicants to finish early.\nTMDSAS early-cycle data\nMissouri interview policy\nStanford AI policy\n\n14. SCREENING APPLICATIONS  /  HOFSTRA–NORTHWELL\nAt Hofstra, AI screens first\n~5,000\napplications\nAI screens\n~800\ninterview invitations\nthe committee offers\nAAMC reporting · January 2025\n1,500–2,000\napplications the\ncommittee reviews\n\n15. ADMISSIONS FREE RESPONSE\nYou wrote your own med school essay.\nAI screens it before a person does.\nHow would you feel, and why?\nWrite a short response.\n\n16. AN EXPERIMENT WITH RESEARCH ABSTRACTS\nDoes AI prefer AI-written abstracts?\nHow often each group picked the paper with the GPT-4 abstract\nAI reviewers\n78%\nHuman reviewers\n61%\nLaurito and colleagues · PNAS (2025), Table 4\n\n17. RESIDENCY APPLICATIONS  /  DERMATOLOGY\nResearch output rose in dermatology\nMean abstracts, presentations, and publications reported by U.S. MD seniors who matched in dermatology.\n2016\n11.7\n2022\n20.9\n2024\n27.7\nStarting in 2026, NRMP reports publications separately.\n2016–2022 trend\nNRMP 2024 · Table DM-1\nNRMP 2026 metric definitions\n\n18. RESIDENCY APPLICATIONS  /  AI-ASSISTED RESEARCH\nCould AI help a review get published?\nA tool like ASReview moves likely relevant abstracts to the top of the screening list.\nWhere AI can help\nCheck which studies qualify, verify the data, assess bias, and decide whether to pool the results.\nA systematic review finds and evaluates studies. A meta-analysis pools their results when it makes sense to combine them.\nWhat the team does (or AI???)\nASReview · Study screening\nCochrane · Meta-analysis\nCochrane · AI in rapid reviews\n\n19. WHAT APPLICANTS THINK  /  HPSA SURVEY\n58.3%\nof surveyed accepted prehealth applicants disagreed that AI makes the playing field more even.\nHealth Professional Student Association · 2026 applicant experience survey",
+          "sources": "The ENGL388V module on AI and writing gave me a starting point. Randall Horton’s essay raised questions about what writers learn while drafting, and the University of Kansas resource gave us examples of how acceptable use depends on the assignment. For this lesson, I added UMD Libraries’ comparison of publisher policies, PCOM’s announcement about medical education, Stanford’s application guidance, and the AAMC account of how Hofstra screens applications. The class survey gave us answers from people in the room to compare with those policies.",
+          "reflectionHeading": "Reflection on teaching the lesson",
+          "reflection": "I presented this lesson to my ENGL395 class. I think this fits ENGL395 because so much of it comes back to writing: who is producing it, who is reading it, and whether we trust it. I revised the tone example more than once. Once I put two versions of the same opinion about the color red on a slide, I had a much simpler way to ask what actually changed in the writing. I also liked having the class survey as a starting point for the journal discussion. Eight people wanted no AI for a journal paper, while the other eight would allow brainstorming or help with an outline or first draft. I thought that was an interesting split because we could talk about where we would draw the line on one specific assignment. I had a lot of examples I wanted to get to. If I taught it again, I would give the journal question more time and keep the residency material for the end if we had time.",
+          "citations": [
+            {
+              "label": "Horton, Randall. “Are We Witnessing the Death of the Writer?” Salon, 23 Sept. 2023.",
+              "url": "https://www.salon.com/2023/09/23/are-we-witnessing-the-of-the-writer-facing-the-ai-crossroads-in-class-and-on-the-page/"
+            },
+            {
+              "label": "University of Kansas, “Ethical Use of AI in Writing Assignments”",
+              "url": "https://cte.ku.edu/ethical-use-ai-writing-assignments"
+            },
+            {
+              "label": "UMD Libraries publisher policy guide",
+              "url": "https://lib.guides.umd.edu/ai-scholarly-communications/publisher-policies"
+            },
+            {
+              "label": "PCOM’s AI strategy announcement",
+              "url": "https://www.pcom.edu/campuses/philadelphia-campus/news-and-events/pcom-news/jason-kaplan-do-named-coordinator-for-ai-strategy.html"
+            },
+            {
+              "label": "Stanford Medicine’s application guidance",
+              "url": "https://med.stanford.edu/md-admissions/how-to-apply.html"
+            },
+            {
+              "label": "AAMC on AI screening at Hofstra",
+              "url": "https://www.aamc.org/news/ai-will-now-read-your-medical-school-application"
+            },
+            {
+              "label": "Temple University Libraries example of ScienceDirect’s Reading Assistant",
+              "url": "https://guides.temple.edu/c.php?g=1496338&p=11261082"
+            }
+          ]
         }
       ]
     },
     "reflections": {
       "title": "Reflections",
-      "intro": "Reflections on what teaching has taught me about writing, mentoring students, and communicating health information to broader audiences.",
+      "intro": "My final reflection connects my Fall 2025 and Fall 2026 experiences with feedback, classroom observation, and teaching about AI in health research.",
       "entries": [
         {
-          "title": "Reflective essay",
-          "description": "A synthesis of my learning and growth across semesters. The final essay will connect specific experiences with my future academic and professional work."
+          "id": "final-uta-reflection",
+          "title": "What I wanted students to do with feedback",
+          "description": "Final reflective essay · Fall 2025 and Fall 2026",
+          "artifactLabel": "Reflective essay",
+          "body": "When I first became a UTA, I thought the part I would have to learn was how to give feedback without discouraging someone. I was fairly comfortable talking to a room, and I had led people before through wrestling. Commenting on a paper felt different. A student might take one sentence I wrote as a sign that they misunderstood the entire assignment. I wanted my comments to make sense to the student and line up with what my professor expected. Two semesters later, I still think about how a comment will land. I spend more of my time thinking about what a student can do with it once I leave.\n\nOne of the experiences I wrote about in my first-semester essay was a student telling me that feedback at the draft stage helped them rethink their approach. The timing mattered. They could still try something different and see whether it worked. In my first learning log, I wrote, “Students often come up to me asking for clarification, which makes me feel like, at the very least, I am approachable.” I was happy to see students felt comfortable asking. Looking back, those questions also gave me information about my own writing. If a student had to ask what a comment meant, I could pay attention to where my explanation left them guessing.\n\nThe Princeton Writing Program’s “Responding to Student Writing” gave me a way to think through that problem. If I tell someone what I understood as a reader and where I lost track of the point, the student has a place to start. I noticed this in my second semester while looking over references. I could mark a reference as wrong, or I could ask the student to open the page and see which organization published it. That question can help with several references, even on another assignment. I have gotten better at being specific and supportive without giving them the answer outright which I honestly think does more harm than good. A student should leave the conversation knowing what they can try next.\n\nMy classroom observations also made me think twice about what I assumed students understood. In the first observation, the UTA broke down a technical topic and gave students a chance to try it with paper examples. I saw how a short activity could help the class get through a topic that is easy to tune out. During my second observation, I had trouble following a discussion from where I was sitting. Some of that had to do with the room. Some of it was that I had walked in with less context than the people taking the class. Saunders and Kardia describe inclusive teaching as something students and instructors build together. That helped me put a name to a practical question I took away from the observation. How can I give more students enough context to join in?\n\nI thought about that question when I prepared my guest lesson about AI in medicine and research. I had plenty of things I wanted to talk about, especially because I am interested in how medical schools use AI and how students are supposed to use it themselves. One of the simplest parts of the lesson was putting two versions of an opinion about the color red side by side. We could compare a casual version with a more formal one before getting into rules about publications or applications. Horton’s essay on AI and writing had already made me think about what we learn through writing. The question I wanted to bring back to the class was what students wanted to be able to do themselves.\n\nThe class survey helped make that question more specific. Of the 16 responses, eight chose no AI for the journal article, four chose brainstorming, and four chose help with an outline or first draft. I thought the split was interesting because students had a concrete writing situation to consider. Someone could explain why they would feel comfortable getting help with an outline and where they would take over when writing the paper. The difference matters to me in biology, too. When I read a paper or talk about research, I want to be able to say where a claim came from, what the evidence actually showed, and what I checked for myself.\n\nBeing a UTA has made me more patient with the time it takes to learn something. I think about this when I read a student’s draft, and I also think about it in health communication. Someone can read a set of instructions and still be unsure what to do first. Meeting that person where they are takes some attention to the words I use and some willingness to ask what they understood. I expected to get more comfortable leading a class, and I did. What surprised me was how much my own writing changed. I now think about who will read what I write and what I am asking them to do after they read it. That is a habit I want to keep when I work with students, colleagues, and eventually patients.",
+          "citationHeading": "Works cited",
+          "citations": [
+            {
+              "label": "Horton, Randall. “Are We Witnessing the Death of the Writer?” Salon, 23 Sept. 2023.",
+              "url": "https://www.salon.com/2023/09/23/are-we-witnessing-the-of-the-writer-facing-the-ai-crossroads-in-class-and-on-the-page/"
+            },
+            {
+              "label": "Princeton Writing Program. “Responding to Student Writing.” Princeton University.",
+              "url": "https://writing.princeton.edu/faculty/teaching-writing/responding-student-writing"
+            },
+            {
+              "label": "Saunders, Shari, and Diana Kardia. “Creating Inclusive College Classrooms.” University of Michigan, 1997.",
+              "url": "https://crlt.umich.edu/gsis/p3_1"
+            }
+          ]
         }
       ]
     }
@@ -160,10 +301,6 @@
     {
       "heading": "Evidence of learning",
       "text": "Review each group’s infographic and explanation for plain language, factual accuracy, audience fit, visual hierarchy, and accessibility. Use the exit ticket to identify remaining questions. Give brief oral feedback during presentations and written comments on submitted infographics."
-    },
-    {
-      "heading": "Sources informing the lesson",
-      "text": "My revised plan draws on AERO’s “How Students Learn Best” for scaffolding and active engagement, Wiggins’ emphasis on transfer for the practical design task, and Hedengren’s approach to feedback as discovery for questions about audience and clarity. The NIH Plain Language Checklist supports the language revision activity. These are the sources identified in my first-semester revision."
     }
   ]
 }
